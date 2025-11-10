@@ -1,0 +1,10 @@
+﻿flask
+pandas
+numpy
+scikit-learn
+joblib
+gunicorn
+   
+seaborn==0.13.2       
+
+
